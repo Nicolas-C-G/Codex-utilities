@@ -21,6 +21,12 @@
 ## Critical scenarios
 [Happy paths, invalid input, permissions, failures, concurrency and edge cases as applicable.]
 
+## Local smoke test
+
+[Follow the README quickstart from a clean checkout. Record dependency readiness, application startup, and the result of a representative user workflow. Give exact commands or browser steps and a pass/fail expectation for each. For database-backed apps, check that the application can connect using its configured role.]
+
+Keep this smoke test distinct from automated integration tests. If those tests need a database or persistent data, document the isolated test environment and its setup.
+
 ## Logging and uninstall verification
 
 - [Trigger a representative startup failure and confirm logs identify the stage and failure category without exposing secrets.]

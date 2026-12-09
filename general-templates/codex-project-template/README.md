@@ -14,8 +14,21 @@
 ## Prerequisites
 [Required tools and versions.]
 
-## Getting started
-[Provide exact installation, configuration and local startup commands.]
+## Local quickstart
+
+1. [Give the exact working directory and commands to check required tool versions.]
+2. [Create local configuration from the tracked example, such as .env.example. Identify required values and where to obtain them.]
+3. [Start dependencies in order. Give the readiness command and expected output for each.]
+4. [Run setup or migrations if needed, then start the app using the exact commands.]
+5. [Give the browser URL, health endpoint, or CLI command and its expected result. Link to the local smoke test.]
+
+### Troubleshooting
+
+| Symptom | Diagnostic command | What to check next |
+|---|---|---|
+| Required setting is missing | `[validate local configuration without printing secrets]` | Check the configuration file location, required variables, and environment overrides. |
+| Local port is already in use | `[identify the process listening on the host port]` | Choose an available host port and update every dependent connection setting. |
+| Database is ready but rejects the app connection | `[test the connection using the app role without printing credentials]` | Check the published host port, actual database and role names, and whether the credentials match the initialized database. |
 
 ## Configuration
 [Describe environment variables using names and safe example values only.]

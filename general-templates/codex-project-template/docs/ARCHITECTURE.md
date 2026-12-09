@@ -20,6 +20,14 @@
 ## Deployment and environments
 [Local, staging and production topology; configuration and observability.]
 
+### Configuration map
+
+| Setting | Read by | Required or default | When applied |
+|---|---|---|---|
+| [Variable or configuration key] | [Component or process] | [Requirement or safe example] | [First initialization, every startup, or runtime] |
+
+[Document precedence between files and environment overrides. For database-backed projects, list the host and container ports, the actual databases and roles created during initialization, and the credential variable each connection URL must use. Explain which settings only take effect on first initialization and how to update existing state safely.]
+
 ## Logging
 
 [Define how the application emits logs, the default level and output destination for each environment, and how developers view or configure them. For long-running applications, use the stack's standard logging facility and prefer structured events. Specify startup stages, severity, event fields, and request or job correlation when applicable. Distinguish configuration failures, dependency connectivity failures, and authentication or permission failures where the runtime can identify them safely. If the project writes log files, define rotation and retention.]

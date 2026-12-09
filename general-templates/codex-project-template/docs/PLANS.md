@@ -9,6 +9,16 @@
 | ID | Deliverable | Status | Verification |
 |---|---|---|---|
 | M-001 | [Small, independently testable outcome] | Not started | [Command or acceptance test] |
+| M-002 | Start the app from a clean checkout and verify the local smoke test, where applicable | Not started | Record evidence from the quickstart and smoke test |
+
+## Local startup evidence
+
+| Check | Command or action | Actual result or blocker |
+|---|---|---|
+| Build passed | [Build command] | Pending |
+| Dependencies ready | [Readiness and application connection checks, if applicable] | Pending |
+| App started | [Startup command and observed local response] | Pending |
+| Smoke test passed | [Representative workflow and expected result] | Pending |
 
 ## Active implementation plan
 1. [Inspect relevant code and dependencies.]
