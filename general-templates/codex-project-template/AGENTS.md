@@ -9,6 +9,8 @@
 - Install: `[command]`
 - Build: `[command]`
 - Test: `[command]`
+- View local logs: `[command]`
+- Uninstall local installation: `[command]`
 - Lint/type-check: `[command]`
 
 ## Engineering rules
@@ -32,4 +34,4 @@ Read only the documents relevant to the task:
 For complex changes, propose a plan before editing. Inspect existing code, implement the smallest coherent change, run relevant checks, and report actual results, unverified checks and remaining risks.
 
 ## Definition of done
-[Specify required checks, review requirements, documentation updates and acceptance criteria.]
+[Specify required checks, review requirements, documentation updates and acceptance criteria. For runnable projects, verify that startup failures produce actionable, credential-free logs. If the project provisions local resources, verify that normal uninstall is safe to rerun, preserves user data, and allows reinstall.]

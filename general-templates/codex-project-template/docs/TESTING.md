@@ -21,6 +21,12 @@
 ## Critical scenarios
 [Happy paths, invalid input, permissions, failures, concurrency and edge cases as applicable.]
 
+## Logging and uninstall verification
+
+- [Trigger a representative startup failure and confirm logs identify the stage and failure category without exposing secrets.]
+- [If the project installs local resources, install, uninstall, and rerun the uninstall. Confirm project-owned runtime resources are removed, unrelated resources are untouched, and retained data is usable after reinstall.]
+- [If an optional purge exists, test its confirmation and deletion scope using disposable data.]
+
 ## CI quality gates
 [Required checks and coverage targets, if justified.]
 

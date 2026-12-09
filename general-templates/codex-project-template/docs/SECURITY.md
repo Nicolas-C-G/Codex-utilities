@@ -21,7 +21,7 @@
 [Allowed commands, sandbox restrictions, network access and actions requiring human approval. Enforce these outside Markdown where possible.]
 
 ## Operational security
-[Logging, monitoring, incident response and deployment safeguards.]
+[Define logging, monitoring, incident response and deployment safeguards. Exclude secrets, credentials, tokens, and sensitive payloads from log messages and error details. Document access and retention for stored logs. Keep sanitization active at every verbosity level.]
 
 ## Security verification
 [Tests and checks that demonstrate controls work.]

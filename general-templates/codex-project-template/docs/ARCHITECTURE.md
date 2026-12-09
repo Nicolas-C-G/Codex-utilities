@@ -20,6 +20,14 @@
 ## Deployment and environments
 [Local, staging and production topology; configuration and observability.]
 
+## Logging
+
+[Define how the application emits logs, the default level and output destination for each environment, and how developers view or configure them. For long-running applications, use the stack's standard logging facility and prefer structured events. Specify startup stages, severity, event fields, and request or job correlation when applicable. Distinguish configuration failures, dependency connectivity failures, and authentication or permission failures where the runtime can identify them safely. If the project writes log files, define rotation and retention.]
+
+## Installation lifecycle
+
+[Identify project-owned processes, services, containers, files, and data created by setup. Define how uninstall removes project-owned runtime resources and preserves configuration and persistent data by default. Explain any required ordering and optional purge behavior. Scope all removal to this installation and require explicit confirmation before irreversible deletion.]
+
 ## Architectural constraints
 [Allowed dependency directions, patterns and invariants.]
 
