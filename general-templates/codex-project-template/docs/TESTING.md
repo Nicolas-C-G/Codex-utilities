@@ -29,7 +29,9 @@ Keep this smoke test distinct from automated integration tests. If those tests n
 
 ## Logging and uninstall verification
 
-- [Trigger a representative startup failure and confirm logs identify the stage and failure category without exposing secrets.]
+- From a clean checkout, follow the README quickstart and trigger an application action. Verify that the documented file under `log/app/` contains the event. When Compose applies, verify that a documented file under `log/docker/` contains a service event.
+- Trigger a representative startup failure and confirm that the log identifies the stage and failure category without exposing secrets. If log initialization itself fails, verify the diagnostic on stderr.
+- Record the commands, verified file paths, and observed event categories in `docs/PLANS.md`. Confirm generated log files are ignored by Git.
 - [If the project installs local resources, install, uninstall, and rerun the uninstall. Confirm project-owned runtime resources are removed, unrelated resources are untouched, and retained data is usable after reinstall.]
 - [If an optional purge exists, test its confirmation and deletion scope using disposable data.]
 

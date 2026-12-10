@@ -30,7 +30,7 @@
 
 ## Logging
 
-[Define how the application emits logs, the default level and output destination for each environment, and how developers view or configure them. For long-running applications, use the stack's standard logging facility and prefer structured events. Specify startup stages, severity, event fields, and request or job correlation when applicable. Distinguish configuration failures, dependency connectivity failures, and authentication or permission failures where the runtime can identify them safely. If the project writes log files, define rotation and retention.]
+[Define how the application emits logs, the default level and output destination for each environment, and how developers view or configure them. For long-running applications, use the stack's standard logging facility and prefer structured events. Specify startup stages, severity, event fields, and request or job correlation when applicable. Distinguish configuration failures, dependency connectivity failures, and authentication or permission failures where the runtime can identify them safely. For local runnable projects, specify how the standard startup workflow writes application logs to `log/app/` and, when Compose is used, captures service logs in `log/docker/`. Define how the directories are created, how capture stops, and how rotation or retention bounds log growth. Set destinations for other environments according to their deployment needs.]
 
 ## Installation lifecycle
 

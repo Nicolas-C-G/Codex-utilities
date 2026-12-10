@@ -2,6 +2,9 @@
 .env
 .env.*
 !.env.example
+# Generated local logs
+/log/**
+!/log/.gitkeep
 # Local editor and OS artifacts
 .DS_Store
 Thumbs.db

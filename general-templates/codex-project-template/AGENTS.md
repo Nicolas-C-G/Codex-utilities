@@ -20,6 +20,12 @@
 - Never hardcode credentials or weaken security controls to pass tests.
 - Request approval before destructive operations, deployment, or major architectural changes.
 
+## Local logging
+
+- For runnable projects, make the documented startup workflow create `log/app/` in the project root and write application logs there by default. If local dependencies run in Docker Compose, capture their logs under `log/docker/` during the same workflow. Document when Docker logging is inapplicable.
+- Capture startup failures where possible. If the configured destination cannot be used, print an actionable error to stderr. Keep generated logs ignored and exclude secrets and sensitive payloads at every log level.
+- Treat file output as part of the local smoke test. Start from a clean checkout, exercise a normal action and a representative startup failure, and record the actual paths and expected events found in the files. Include a Compose service event when applicable.
+
 ## Documentation map
 Read only the documents relevant to the task:
 - `docs/REQUIREMENTS.md`: product requirements and acceptance criteria.

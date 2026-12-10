@@ -35,7 +35,9 @@
 
 ## Logs and troubleshooting
 
-[Show how to follow application and dependency logs, where they are stored, and how to adjust verbosity. Include observed startup errors, a diagnostic command for each, and the next action. Where applicable, cover missing configuration, a port already in use, and a dependency that is running but rejects the application's connection.]
+The local startup workflow must create `log/app/` and write application logs there. For projects with Docker Compose services, the workflow must also capture service logs under `log/docker/`. Paths are relative to the project root.
+
+[Give the exact startup and log viewing commands, filenames, verbosity controls, and retention policy. For Compose, explain how capture starts and stops with the documented workflow. Describe what happens to logs on restart and uninstall. Include observed startup errors, a diagnostic command for each, and the next action. Where applicable, cover missing configuration, a port already in use, an unwritable log directory, and a dependency that is running but rejects the application's connection.]
 
 ## Uninstall
 
